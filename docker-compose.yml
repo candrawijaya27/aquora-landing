@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  aquora-landing:
+    build: .
+    container_name: aquora-landing
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    volumes:
+      - ./public/data:/usr/share/nginx/html/data

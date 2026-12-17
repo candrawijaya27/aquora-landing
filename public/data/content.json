@@ -1,0 +1,153 @@
+{
+  "promoBanner": "🔥 PROMO HARI INI: Beli 2 Botol Diskon Rp 30.000 + Free Tester Set! (Sisa 14 Paket)",
+  "whatsappNumber": "6285810208120",
+  "tiktokUrl": "https://tiktok.com/@aquora.parfum",
+  "instagramUrl": "https://instagram.com/aquora_parfum",
+  "products": [
+    {
+      "id": "pink-chiffon",
+      "name": "Aquora Pink Chiffon",
+      "tagline": "Sweet, Girly & Soft Romantic",
+      "badge": "Best Seller TikTok",
+      "price": "Rp 149.000",
+      "originalPrice": "Rp 250.000",
+      "image": "/pink-chiffon-edp.png",
+      "description": "Aroma manis buah dan bunga lembut yang memancarkan kesan feminin, ceria, dan romantis sepanjang hari.",
+      "notes": {
+        "top": ["Wild Berries", "Pear", "Peach Nectar"],
+        "middle": ["Pink Water Lily", "Apple Blossom", "Tiare Flower"],
+        "base": ["Vanilla Orchid", "Coconut Cream", "Soft Musk"]
+      },
+      "mood": "girly"
+    },
+    {
+      "id": "scandal",
+      "name": "Aquora Scandal",
+      "tagline": "Seductive Honey Gourmand & Bold",
+      "badge": "Sensual & Bold",
+      "price": "Rp 159.000",
+      "originalPrice": "Rp 270.000",
+      "image": "/scandal-edp.png",
+      "description": "Wangi madu mewah yang berpadu dengan kehangatan gourmand. Sangat cocok untuk kencan malam dan pesta.",
+      "notes": {
+        "top": ["Blood Orange", "Mandarin Orange"],
+        "middle": ["Honey", "Gardenia", "Orange Blossom", "Jasmine", "Peach"],
+        "base": ["Beeswax", "Caramel", "Patchouli", "Licorice"]
+      },
+      "mood": "seductive"
+    },
+    {
+      "id": "jlo-still",
+      "name": "Aquora JLO Still",
+      "tagline": "Clean Earl Grey Tea & Sophisticated",
+      "badge": "Fresh & Elegant",
+      "price": "Rp 149.000",
+      "originalPrice": "Rp 250.000",
+      "image": "/fotoprodjlostillEDP.png",
+      "description": "Kombinasi teh Earl Grey dan sake yang memberikan sensasi bersih, elegan, dan profesional untuk aktivitas harian.",
+      "notes": {
+        "top": ["Earl Grey Tea", "White Pepper", "Mandarin Orange", "Apple", "Rice"],
+        "middle": ["Jasmine", "Lily-of-the-Valley", "Freesia", "Honeysuckle", "Rose", "Orange Blossom"],
+        "base": ["Pepper", "Musk", "Cedar", "Sandalwood", "Amber"]
+      },
+      "mood": "clean"
+    },
+    {
+      "id": "black-opium",
+      "name": "Aquora Black Opium",
+      "tagline": "Dark Coffee & Bourbon Vanilla",
+      "badge": "Midnight Mystery",
+      "price": "Rp 169.000",
+      "originalPrice": "Rp 290.000",
+      "image": "/black-opium-edp.png",
+      "description": "Perpaduan adiktif antara aroma kopi hitam yang pekat dan manisnya bourbon vanilla yang memikat.",
+      "notes": {
+        "top": ["Pear", "Pink Pepper", "Orange Blossom"],
+        "middle": ["Coffee", "Jasmine", "Bitter Almond", "Licorice"],
+        "base": ["Vanilla", "Patchouli", "Cedar", "Cashmere Wood"]
+      },
+      "mood": "bold"
+    },
+    {
+      "id": "blue-emotion",
+      "name": "Aquora Blue Emotion",
+      "tagline": "Aquatic Ocean Fresh & Crisp Bergamot",
+      "badge": "Refreshing Energy",
+      "price": "Rp 149.000",
+      "originalPrice": "Rp 250.000",
+      "image": "/blue-emotion-edp.png",
+      "description": "Kesegaran hembusan angin laut dan bergamot yang membangkitkan semangat dan rasa percaya diri instan.",
+      "notes": {
+        "top": ["Bergamot", "Marine Notes", "Lemon Zest"],
+        "middle": ["Sea Salt", "Lavender", "Geranium"],
+        "base": ["White Musk", "Dry Amber", "Cedarwood"]
+      },
+      "mood": "fresh"
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Siti A.",
+      "location": "Jakarta",
+      "rating": 5,
+      "text": "Sumpah wangi Pink Chiffon tahan seharian kena angin motor tetep wangi manis lembut! Pasti repeat order.",
+      "product": "Aquora Pink Chiffon"
+    },
+    {
+      "name": "Rizky P.",
+      "location": "Bandung",
+      "rating": 5,
+      "text": "Awalnya ragu beli blind buy Scandal, ternyata aslinya semewah itu parfum jutaan. Recommended seller!",
+      "product": "Aquora Scandal"
+    },
+    {
+      "name": "Dinda K.",
+      "location": "Surabaya",
+      "rating": 5,
+      "text": "JLO Still juara bgt buat ngantor. Wangi tehnya bersih gak bikin pusing sama sekali. Best purchase di TikTok!",
+      "product": "Aquora JLO Still"
+    },
+    {
+      "name": "Maya R.",
+      "location": "Jakarta",
+      "rating": 5,
+      "text": "Black Opium-nya wangi kopi vanilla yang mewah, cocok dipakai malam hari. Packaging juga rapi dan cepat sampai.",
+      "product": "Aquora Black Opium"
+    },
+    {
+      "name": "Fina A.",
+      "location": "Bekasi",
+      "rating": 5,
+      "text": "Blue Emotion segar banget! Awet dari siang sampai sore dan aromanya gak terlalu berat buat sehari-hari.",
+      "product": "Aquora Blue Emotion"
+    },
+    {
+      "name": "Arini S.",
+      "location": "Yogyakarta",
+      "rating": 5,
+      "text": "Wanginya elegan dan tahan lama. Sudah coba beberapa spray, tetap wangi setelah seharian di luar.",
+      "product": "Aquora JLO Still"
+    },
+    {
+      "name": "Nanda P.",
+      "location": "Malang",
+      "rating": 5,
+      "text": "Pesanan datang aman dan sesuai. Pink Chiffon lembut, manis, tapi tetap punya kesan clean.",
+      "product": "Aquora Pink Chiffon"
+    },
+    {
+      "name": "Kevin H.",
+      "location": "Medan",
+      "rating": 5,
+      "text": "Scandal cocok buat acara malam. Honey gourmand-nya unik dan cukup nempel di baju.",
+      "product": "Aquora Scandal"
+    },
+    {
+      "name": "Rara M.",
+      "location": "Semarang",
+      "rating": 5,
+      "text": "Koleksi parfum terfavorit sekarang. Ukurannya pas, wanginya premium, dan adminnya responsif.",
+      "product": "Aquora Blue Emotion"
+    }
+  ]
+}
